@@ -1,0 +1,14 @@
+﻿
+
+Name             : TEST 1 HMI
+Plantform        : a40i
+HMIOrPC          : Haiwell HMI B7H
+ScreenSize       : 1024x600
+StartWindowId    : 61
+WinCache         : 1
+DevOfflineEnable : 1
+IsCompiled       : 1
+
+
+
+

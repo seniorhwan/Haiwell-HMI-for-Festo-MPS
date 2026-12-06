@@ -1,0 +1,4 @@
+﻿"ID","Name","ChannelType","ComPort","ComDevNumber","CommType","ComProtocol","ComBaudrate","ComDatabits","ComParity","ComStopbits","Timeout","InitErrorCount","TryCommCount","TryIntervalSecond","IntervalOfComm","Interval_H","Interval","Interval_L","BlockLength","HighLowSwitch"
+"9","Modbus_1","COM","COM2","1","RS-485","RTU_RS485","9600","8","None","1","500","5","3","1000","20","100","300","1000","48","CDAB"
+"10","Modbus_2","COM","COM2","2","RS-485","RTU_RS485","9600","8","None","1","500","5","3","1000","20","100","300","1000","48","CDAB"
+"11","Modbus_3D","COM","COM2","3","RS-485","RTU_RS485","9600","8","None","1","500","5","3","1000","20","100","300","1000","48","CDAB"

@@ -1,0 +1,9 @@
+*.bak*
+*.tmp
+*.log
+TempRuntime/
+Runtime/
+RuntimeJSTempPath/
+JavaScriptCache/
+.DS_Store
+Thumbs.db
